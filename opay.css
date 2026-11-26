@@ -347,3 +347,188 @@ body{
     color:#1dc99f;
     font-weight: 900;
 }
+
+.vidcontainer{
+    display: flex;
+    flex-direction: column;
+    margin-left: 48px;
+}
+.imagecontainer{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.feel:hover{
+    opacity: -8;
+}
+
+.imagecontainer h5{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #697988;
+    margin-top: 7px;
+}
+.imagecontainer p{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+    font-size: 8px;
+    color: #210f60;
+    margin-top: 1px;
+}
+.vidcontainer h1{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    color: #210f60;
+}
+
+.securitycontain{
+    display: flex;
+    background-color: #1dc99b;
+    width: 100%;
+    gap: 84px;
+    padding: 72px 54px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.secureimg{
+   display: flex;
+   flex-direction: column;
+   margin-left: 32px;
+   gap: 20px;
+   height: 100px;
+}
+
+.securemsg{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    line-height: 0.9;
+}
+.securitycontain h1{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 900;
+    font-size: 42px;
+    color: #210f60;
+    margin-top: -8px;
+}
+.securitycontain h2{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #ffffff;
+}
+.securitycontain p{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #ffffff;
+}
+.customer-serv{
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.customer-serv h1{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 900;
+    font-size: 42px;
+    color: #210f60;
+}
+.customer-serv h5{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: #210f60;
+}
+.customer-serv p{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #210f60;
+}
+
+.customtext{
+    margin-left: 72px;
+    width: 40%;
+    justify-content: center;
+    align-items: center;
+}
+.customimg{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.video2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 72px;
+}
+
+.footercontain{
+    display: flex;
+    flex-direction: column;
+    background-image: url("ASSETS/foot-bc.b0ffc26.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #1dc99b;
+    line-height: 1.8;
+    padding-bottom: 20px;
+}
+
+.contain1{
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    margin-top: 72px;
+    margin-left: 72px;
+}
+.contain2{
+    display: flex;
+    flex-direction: column;
+    margin-top: 32px;
+    margin-left: 72px;
+    line-height: 0.1;
+    margin-top: -32px;
+}
+
+.footercontain h1{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    color: #ffffff;
+}
+.footercontain p{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 500;
+    font-size: 10px;
+    color: #ffffff;
+}
+
+.footer-bottom{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: #d2f5ec;
+}
+.opayimg{
+    width: 85px;
+    margin-left: 72px;
+}
+.footericon{
+    display: flex;
+    margin-right: 84px;
+}
+
+.footer-bottom h3{
+    color: #210f60;
+}
